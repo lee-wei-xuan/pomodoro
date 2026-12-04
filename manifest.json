@@ -1,0 +1,17 @@
+{
+  "name": "Pomodoro Timer",
+  "short_name": "Pomodoro",
+  "description": "Minimalist Pomodoro timer with 25-minute work and 5-minute break modes.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f6f3",
+  "theme_color": "#f2f6f3",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
