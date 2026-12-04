@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>25:00 · Work — Pomodoro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="timer-card" aria-label="Pomodoro Timer">
+      <div class="mode-switch" role="tablist" aria-label="Timer mode">
+        <button
+          id="mode-work"
+          class="mode-btn is-active"
+          type="button"
+          role="tab"
+          aria-selected="true"
+          data-mode="work"
+        >
+          Work
+        </button>
+        <button
+          id="mode-break"
+          class="mode-btn"
+          type="button"
+          role="tab"
+          aria-selected="false"
+          data-mode="break"
+        >
+          Break
+        </button>
+      </div>
+
+      <div class="timer-ring-wrap">
+        <svg class="progress-ring" viewBox="0 0 240 240" aria-hidden="true">
+          <circle class="progress-ring-track" cx="120" cy="120" r="106" />
+          <circle id="progress-circle" class="progress-ring-fill" cx="120" cy="120" r="106" />
+        </svg>
+
+        <div class="timer-readout">
+          <p id="status-label" class="status-label">Focus</p>
+          <time id="time-display" class="time-display" aria-live="off">25:00</time>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="toggle-btn" class="btn btn-primary" type="button">
+          Start
+        </button>
+        <button id="reset-btn" class="btn btn-secondary" type="button">
+          Reset
+        </button>
+      </div>
+
+      <footer class="card-footer">
+        <span id="session-count" class="session-count">0 sessions completed</span>
+        <button
+          id="sound-toggle"
+          class="sound-btn"
+          type="button"
+          aria-pressed="true"
+          title="Toggle completion chime"
+        >
+          Chime: On
+        </button>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
